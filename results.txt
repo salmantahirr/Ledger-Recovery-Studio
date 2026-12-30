@@ -1,0 +1,4 @@
+Refused 4 UNIQUE constraint failed: loan.book_id
+Refused 1001 FOREIGN KEY constraint failed
+SEARCH loan USING INDEX active (book_id=?)
+Restored original member. Integrity and references OK.
